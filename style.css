@@ -1,0 +1,125 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', sans-serif sans-serif;
+    background-color:#66cbea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh
+}
+
+/* Calculadora base */
+.calculator {
+    width: 580px;
+    background-color: #5a0444;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    padding: 20px;
+}
+
+/* Estilo de la pantalla */
+.display {
+    background-color: #8a118a;
+    color: #ffffffef;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    word-break: break-all;
+    overflow: hidden;
+}
+
+/* Contenedor de teclas */
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Estilos general de los botones */
+button {
+    border: Safari 1;
+    border-radius: 15px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:active {
+    transform: scale(0.85);
+}
+
+/* Números */
+.key-number {
+    background-color: #ffb8fb;
+    color: #1a1a1a;
+}
+
+.key-number:hover {
+    background-color: #1e1f1f;
+}
+
+
+/* Operadores */
+.key-operator {
+    background-color: #fd4fd2;
+    color: white;
+}
+
+.key-operator:hover {
+    background-color: #c037c0;
+}
+.key-zero {
+    grid-column: span 2;
+}
+/* Botón de igual */
+.key-equals {
+    background-color: #6e09cc;
+    color: white;
+}
+/* Espacio */
+.key-equals {
+    grid-row: span 2;
+}
+
+.key-equals:hover {
+    background-color: #6e09cc;
+}
+
+/* Botón de limpiar */
+.key-clear {
+    background-color: #ee2bee;
+    color: white;
+}
+
+.key-clear:hover {
+    background-color: #c02bac;
+}
+
+/* Botón decimal */
+.key-decimal {
+    background-color: #ffffff;
+    color: rgb(14, 14, 14);
+}
+
+.key-decimal:hover {
+    background-color: #7f8c8d;
+}
+
